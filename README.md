@@ -14,7 +14,6 @@
 
 ---
 
----
 
 ## 📂 Repository Structure
 
@@ -143,17 +142,15 @@ High sales volume does not guarantee profitability. Retail businesses frequently
 
 ---
 
+
+
 ## 👤 Author
 **Sharini G.**  
 Aspiring Data Analyst | SQL • Python • Power BI • Tableau • Excel  
 🔗 [GitHub Profile](https://github.com/sharini16173)
-```
 
-##  Author & Proffesional Links
 
-**Sharini G**  
-Aspiring Data Analyst
+- 💼 LinkedIn: [linkedin.com/in/sharini-g-571546382](https://www.linkedin.com/in/sharini-g-571546382)
+- 📧 Email: [g.sharini1601@gmail.com](mailto:g.sharini1601@gmail.com)
+- 🐙 GitHub: [github.com/sharini16173](https://github.com/sharini16173)
 
-- **LinkedIn:** www.linkedin.com/in/sharini-g-571546382
-- **GitHub:** https://github.com/sharini16173
-- **Email:**  g.sharini1601@gmail.com
